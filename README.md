@@ -1,110 +1,164 @@
-<!-- Typing Animation Header -->
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=26&pause=1000&color=00C2FF&center=true&vCenter=true&width=800&lines=Hi+there+👋,+I'm+Rahul+Patel!;Data+Science+Student+📊;Python+Developer+🐍;Machine+Learning+Enthusiast+🤖;Turning+Data+into+Insights+💡)](https://git.io/typing-svg)
+<!--
+  GitHub Profile README | Rahul Patel
+  Keep the content factual and update it as your skills and projects grow.
+-->
+
+<div align="center">
+
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=900&color=38BDF8&center=true&vCenter=true&width=850&lines=Hey%2C+I'm+Rahul+Patel+%F0%9F%91%8B;Data+Science+Undergraduate+%F0%9F%93%8A;Python+%7C+SQL+%7C+Data+Analytics;Building+with+Data%2C+One+Project+at+a+Time" alt="Typing SVG" />
+
+  <p>
+    <a href="https://www.linkedin.com/in/rahul-patel74/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+    <a href="mailto:rpstranger74@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+    <a href="https://github.com/rahul-patel74"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  </p>
+
+  ![Profile views](https://komarev.com/ghpvc/?username=rahul-patel74&style=flat-square&color=38BDF8&label=PROFILE+VIEWS)
+
+</div>
 
 ---
 
-## 👨‍💻 About Me  
+## 👨‍💻 About Me
 
-🎓 I'm a **Data Science student** passionate about **Machine Learning, AI, and Data Analytics**.  
-💡 I enjoy transforming raw data into meaningful insights and actionable solutions.  
-🧠 Currently learning **Deep Learning**, **NLP**, and **Model Deployment**.  
-🤝 Open to collaborations on **Data Science**, **Python**, and **AI-driven** projects.  
-⚡ Fun fact: I can spend hours optimizing one line of code for efficiency 😄  
+I'm a **B.Tech Data Science student** interested in turning raw data into useful insights and building practical data-driven solutions.
 
----
-
-### 🌐 Connect with Me  
-📧 **Email:** [rpstranger74@gmail.com](mailto:rpstranger74@gmail.com)  
-💼 **LinkedIn:** [linkedin.com/in/rahul-patel74](https://www.linkedin.com/in/rahul-patel74)  
-💻 **Portfolio:** *coming soon...*  
+- 📊 Interested in **Data Analytics, Data Science, and Machine Learning**.
+- 🐍 Work with **Python, Pandas, NumPy, and SQL** for data analysis and problem-solving.
+- 🗄️ Have hands-on experience with **MySQL, Power BI, and Streamlit** through projects.
+- 🔧 Enjoy building end-to-end projects, exploring datasets, and improving how I write and maintain code.
+- 🌱 Currently strengthening my skills in **statistics, machine learning, data visualization, and analytical problem-solving**.
+- 🤝 Interested in meaningful collaborations and open-source contributions.
 
 ---
 
-### 🧰 Tech Stack  
+## 🧰 Tech Stack
 
-#### 🐍 Programming & Libraries  
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-0C55A5?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4A90E2?style=for-the-badge&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+### Languages & Data
+<p>
+  <img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
 
-#### 🗄️ Databases & Tools  
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=power-bi&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626.svg?style=for-the-badge&logo=Jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### Python Libraries & Analytics
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge" alt="Seaborn" />
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+</p>
 
----
-
-### 🏗️ Currently Working On  
-
-- 🧮 Building **Machine Learning** models for predictive analytics  
-- 📊 Exploring **EDA and visualization techniques** with Matplotlib & Seaborn  
-- 🤖 Implementing **Deep Learning** with TensorFlow and Keras  
-- 🗂️ Creating **Power BI dashboards** to visualize key business metrics  
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter" alt="Git, GitHub, VS Code and Jupyter" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
 
 ---
 
-### 🏆 Achievements  
+## 🚀 Featured Projects
 
-- 🌟 Completed **ML & Data Analysis** projects  
-- 🧩 Solved 300+ problems on **LeetCode & GeeksforGeeks**  
-- 🎓 Certified in **Python for Data Science** *(Coding Cloud Institution(Ahmedabad))*  
-- 📊 Built interactive dashboards using **Power BI & Matplotlib**  
-
----
-
-### 🎯 2025 Goals  
-
-- ✅ Contribute to **Open Source** Data Science projects  
-- 🚀 Build a complete **ML pipeline with deployment**  
-- 💼 Land an internship in **AI / Data Science**  
-- 🧠 Master **Deep Learning** and **Natural Language Processing**  
-
----
-
-### 📊 GitHub Stats  
-
-![Profile Views](https://komarev.com/ghpvc/?username=rahul-patel74&color=brightgreen)
-![GitHub Followers](https://img.shields.io/github/followers/rahul-patel74?label=Followers&style=social)
-![GitHub Stars](https://img.shields.io/github/stars/rahul-patel74?label=Stars&style=social)
+A selection of projects where I've worked with data preparation, analysis, databases, visualization, and application development.
 
 <table>
   <tr>
-    <td><img src="https://github-readme-streak-stats.herokuapp.com/?user=rahul-patel74&theme=neon-palenight&hide_border=true&card_width=705" /></td>
-  </tr>
-  <tr>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rahul-patel74&theme=2077" /></td>
+    <td width="50%" valign="top">
+      <h3>🛒 E-commerce Customer Intelligence</h3>
+      <p>
+        An end-to-end customer and retention analytics project using the Brazilian Olist e-commerce dataset.
+      </p>
+      <ul>
+        <li>Python data exploration, cleaning, and validation</li>
+        <li>Relational MySQL database and SQL analysis</li>
+        <li>RFM customer segmentation and cohort retention analysis</li>
+        <li>Interactive Streamlit analytics application and Power BI reporting</li>
+      </ul>
+      <p><strong>Tools:</strong> Python · MySQL · SQL · Power BI · Streamlit</p>
+      <p>
+        <a href="https://github.com/rahul-patel74/ecommerce-customer-intelligence"><strong>Repository ↗</strong></a>
+        &nbsp;·&nbsp;
+        <a href="https://ecommerce-customer-intelligence-dashboard.streamlit.app/"><strong>Live Dashboard ↗</strong></a>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Retail Sales & Profitability Intelligence</h3>
+      <p>
+        A retail analytics project focused on sales performance, product profitability, customer segments, regional trends, and discount effectiveness.
+      </p>
+      <ul>
+        <li>Data understanding, cleaning, and exploratory analysis</li>
+        <li>Business-focused SQL queries and analytical reports</li>
+        <li>Power BI dashboard for business performance monitoring</li>
+        <li>Findings translated into practical business recommendations</li>
+      </ul>
+      <p><strong>Tools:</strong> Python · Pandas · MySQL · SQL · Power BI</p>
+      <p>
+        <a href="https://github.com/rahul-patel74/retail-sales-profitability-intelligence"><strong>Repository ↗</strong></a>
+      </p>
+    </td>
   </tr>
 </table>
 
-<table>
-  <tr>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=rahul-patel74&theme=aura_dark" /></td>
-    <td><img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rahul-patel74&theme=aura_dark" /></td>
-  </tr>
-</table>
+---
+
+## 🌟 Open Source
+
+### HatchZip — JSON CLI Output
+
+Contributed to [HatchZip](https://github.com/xevrion/hatchzip), an open-source archive extraction tool written in Rust.
+
+**Merged contribution:** [PR #155 — Add JSON output for `list` and `check`](https://github.com/xevrion/hatchzip/pull/155)
+
+- Added machine-readable JSON output through the CLI's `--json` flag.
+- Implemented structured archive inventory and extraction space-plan output.
+- Added integration test coverage for archive formats and edge cases.
+- Worked with Rust, Serde, CLI integration, and the existing project test suite.
+
+<sub>PR merged on November 27, 2026.</sub>
 
 ---
 
-### 🌈 Activity Graph  
-![Rahul Patel's Graph](https://github-readme-activity-graph.vercel.app/graph?username=rahul-patel74&theme=react-dark&hide_border=true&area=true)
+## 📚 Currently Focusing On
+
+- Strengthening SQL and analytical problem-solving.
+- Building deeper understanding of statistics and machine learning.
+- Improving model evaluation and end-to-end ML workflows.
+- Developing clear, reproducible projects with useful documentation.
+- Practicing technical communication and explaining project decisions.
 
 ---
 
-### 🎮 Fun Zone  
+## 📊 GitHub at a Glance
 
-💬 *“Without data, you're just another person with an opinion.”* — W. Edwards Deming  
-🎵 I code better with lo-fi beats playing in the background.  
-☕ Can’t start debugging without coffee.  
-📚 Favorite topics: **Statistics, Algorithms, and Machine Learning**.  
+<div align="center">
+
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rahul-patel74&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rahul-patel74&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+
+  <br/>
+
+  <img width="80%" src="https://streak-stats.demolab.com?user=rahul-patel74&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+  <br/>
+
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rahul-patel74&theme=tokyo-night&hide_border=true&area=true" alt="GitHub activity graph" />
+
+</div>
 
 ---
 
-⭐ **“Turning data into decisions and ideas into reality.”**
+## 🤝 Let's Connect
+
+I'm always interested in connecting with people working in data, software, and open source.
+
+- **LinkedIn:** [rahul-patel74](https://www.linkedin.com/in/rahul-patel74/)
+- **Email:** [rpstranger74@gmail.com](mailto:rpstranger74@gmail.com)
+- **GitHub:** [@rahul-patel74](https://github.com/rahul-patel74)
+
+<div align="center">
+
+  **"Turning data into insights, and insights into action."** 💡
+
+</div>
